@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin: 20px 2rem;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <div class="container">
+        <h1>Falling Rectangles</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+            In this project, you'll create a Rectangle class with properties like position, size, and color. Each rectangle will move downward slowly, creating a simple falling effect. You'll create a list of multiple rectangles and animate them using a for loop inside the game loop.
+
+<br>To complete this project:
+
+
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>Define a Rectangle class with __init__(), draw(), and move() methods.</li>
+            <li>Create 3 different rectangles and store them in a list.</li>
+            <li>In every frame, draw and move each rectangle.</li>
+            <li>Watch them fall!</li>
+        </ul>
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>
+                Here are the steps you need to follow:
+
+<br><br>Step 1: Create the Rectangle class (above the while loop)
+
+            </b>
+        </p>
+
+        <ul style="font-size: 1.5rem; text-align: left;">
+
+           <li>At the top of your file, above the while loop, do the following:
+            <ul>
+                <li>
+                    Create a class named Rectangle using:
+<br><b>class Rectangle:</b>
+
+                </li>
+                <li>
+                    Inside it, define the __init__() method with the parameters:
+<br><b>x, y, width, height, color</b>
+
+                </li>
+                <li>
+                    Inside __init__(), assign the parameters to the object using:
+<br><b>self.x = x, self.y = y, self.width =  width, self.height =  height, self.color = color</b>
+
+                </li>
+            </ul>
+           </li>
+        </ul>
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 2: Add a draw method (inside the Rectangle class)</b>
+
+        </p>
+        <ul style="font-size: 1.5rem; text-align: left;">
+
+            <li>
+                Still inside the class:
+                <ul>
+                    <li>Define a method called <b>draw(self)</b></li>
+                    <li>Inside this method, use <b>pygame.draw.rect()</b> to draw the rectangle. Use self.x, self.y, self.width, self.height, and self.color in the function.</li>
+                </ul>
+            </li>
+        </ul>
+        <p style="font-size: 1.5rem; text-align: left;">
+            <b>Step 3: Add a move method (inside the Rectangle class)</b>
+
+        </p>
+        <ul style="font-size: 1.5rem; text-align: left;">
+            <li>Inside the same class:</li>
+            <li>Define a method called move(self)</li>
+            <li>Inside this method, write code to increase self.y by 0.2
+<br>(This will make the rectangle move downwards)
+</li>
+        </ul>
+
+        <p style="font-size: 1.5rem; text-align: left;">
+            <b>Step 4: Create a list of Rectangle objects (just above the while loop)</b>
+        </p>
+        <ul style="font-size: 1.5rem; text-align: left;">
+            <li>
+                Outside the class and just above your while running: loop:
+                <ul>
+                    <li>Create a list called <b>rectangles</b></li>
+                    <li>
+                        Add three Rectangle objects with different:
+                        <ul>
+                            <li>x and y positions</li>
+                            <li>widths and heights</li>
+                            <li>colors like (255, 0, 0), (0, 255, 0), etc</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Here’s an example of what your list might look like:
+<br>rectangles = [
+   <br> Rectangle(100, 150, 60, 40, (255, 0, 0)),
+   <br> Rectangle(300, 200, 80, 50, (0, 255, 0)),
+   <br> Rectangle(500, 100, 100, 30, (0, 0, 255))
+<br>]
+
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <p style="font-size: 1.5rem; text-align: left;">
+          <b>Step 5: Call the methods in the correct order (inside the while loop)</b>  
+        </p>
+        <ul style="font-size: 1.5rem; text-align: left;">
+            <li>
+                Inside while running: loop, do the following in this exact order:
+                <ul>
+                    <li>Add the command to color the background using screen.fill()</li>
+                    <li>
+                        Write a for loop to go through each rectangle in the rectangles list. Inside the for loop:
+                        <ul>
+                            <li>Call draw() method for each object</li>
+                            <li>Call move() method for each object</li>
+                        </ul>
+                    </li>
+                    <li>Outside the for loop, call pygame.display.update() to refresh the screen</li>
+                </ul>
+            </li>
+        </ul>
+        
+        
+
+         
+
+         
+
+        
+        <div style="display: flex;">
+            <div style="width: 50%;"> 
+                <p> <a href="https://github.com/WayToSucceed-Coding/Falling-Rectangles-Template.git" target="_blank" class="button">Project Template</a></p>
+            </div>
+            <div style="width: 50%;">
+                <p> <a href="https://waytosucceed.github.io/PY_projectshare/" target="_blank" class="button">👉 STEPS FOR SUBMITTING PROJECT</a></p>
+            </div>
+        </div>
+        <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div>
+        
+        <!-- Hidden Images -->
+       
+        <img style="width: 60%;" src="1.gif" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+        
+        
+        
+        
+    </div>
+
+    <script>
+        // Get the image and button elements
+        
+        var image1 = document.getElementById("sampleImage1");
+        
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function() {
+            if (image1.style.display === "none" || image1.style.display === "") {
+                
+                image1.style.display = "block"; // Show the second image
+            } else {
+               
+                image1.style.display = "none"; // Hide the first image
+                 // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
